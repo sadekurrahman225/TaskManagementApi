@@ -6,19 +6,27 @@ Built with .NET 8 and ASP.NET Core Web API
 HTTPS enabled for secure communication
 CORS configured for Angular frontend
 Swagger UI for API documentation
+SQL Server database with Entity Framework Core code-first migrations
 Follows REST best practices
 
 Getting Started
 
-Prerequisites: Install .NET 8 SDK.
-Clone the repo: git clone https://github.com/yourusername/task-management-api.git
+Prerequisites: Install .NET 8 SDK and SQL Server Express.
+Clone the repo: git clone https://github.com/sadekurrahman225/task-management-api.git
 Restore dependencies: dotnet restore
+Apply migrations: dotnet ef database update
 Run the API: dotnet run
 Access Swagger: Open https://localhost:7160/swagger in your browser.
 
+Database
+
+Uses SQL Server with EF Core code-first migrations.
+Connection string configured in appsettings.json.
+Run dotnet ef migrations add InitialCreate to create new migrations.
+
 Upcoming Features
 
-Entity Framework Core for data persistence
+Task model and CRUD endpoints
 JWT-based authentication and role management
 Integration with Angular frontend for task management UI
 
